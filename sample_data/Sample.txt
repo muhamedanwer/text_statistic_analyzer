@@ -1,0 +1,12 @@
+I love NLP.
+NLP is amazing.
+I love Python.
+This sample text includes multiple sentences, punctuation, numbers, and special cases.
+For example: NLP, NLTK, spaCy, and transformers are popular tools.
+Can the analyzer handle URLs like https://example.com, emails like test@example.com, and dates such as 2024-07-10?
+Does it count hyphenated-words, contractions like don't, and possessives like user's correctly?
+Repeat words, repeated repeated, should be counted accurately.
+Check uppercase words, lowercase words, mixedCaseWords, and abbreviations (e.g., etc., i.e., U.S.A.).
+A final sentence: text analysis is useful for summarizing, tokenizing, and extracting statistics from documents.
+
+
